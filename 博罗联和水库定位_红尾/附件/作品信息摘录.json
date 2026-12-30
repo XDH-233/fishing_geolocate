@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-12-29",
+  "short_url": "https://v.douyin.com/vJJ4b7Iy8wI/",
+  "share_url": "https://www.iesdouyin.com/share/video/7724635051388581988/",
+  "excerpt": {
+    "aweme_id": "7724635051388581988",
+    "desc": "冬季水库猎翘 #路亚 #探钓 #翘嘴 #路亚精彩瞬间 #路亚翘嘴",
+    "create_time": 1798531754,
+    "video": {
+      "duration": 72900,
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "fish_user_confirmed": "红尾",
+  "local_media": {
+    "name": "douyinsaver.com-7724635051388581988.mp4",
+    "sha256": "179d5729658253090a4696ab8172bc53e8093075cc489330d4903992c64e9c41",
+    "size": [
+      720,
+      1280
+    ],
+    "frames": 2175,
+    "duration_s": 72.9
+  },
+  "camera": {
+    "fx_fy_k1_k2_cx_cy": [
+      536.296115936412,
+      521.5255386519893,
+      -0.021856199651179044,
+      0.01467192611597607,
+      359.2929334688841,
+      623.0176253232783
+    ],
+    "base_pitch_roll_deg": [
+      -2.627761636935525,
+      0.08476935222659934
+    ]
+  }
+}
