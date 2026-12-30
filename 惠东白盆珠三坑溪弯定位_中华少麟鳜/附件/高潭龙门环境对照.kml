@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>溪谷环境对照 · 非实测钓点</name>
+    <Placemark>
+      <name>白盆珠 · 三坑片头候选</name>
+      <description>朝向约 242°，约 31 米处有路，遮挡情况未核。仅作地貌复核，实际下竿站位、路线和许可均未核实。</description>
+      <Point>
+        <coordinates>115.187053,23.075912,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>惠东 · 谭公庙附近急弯</name>
+      <description>两岸林地多，急弯有宽砾滩和深色水面。远山与近坡未能同时吻合，镇界归属待核。仅作地貌复核，实际下竿站位、路线和许可均未核实。</description>
+      <Point>
+        <coordinates>115.296053,23.276151,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>高潭 · 大星村方向</name>
+      <description>林间有乱石溪槽，单侧有一条窄路。镜像拟合较好，未见同形的大潭口。仅作地貌复核，实际下竿站位、路线和许可均未核实。</description>
+      <Point>
+        <coordinates>115.391110,23.271115,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>龙门 · 南昆山花竹村以南</name>
+      <description>林地包围小溪弯，能见库湾和横向构筑物。镜像时远山更像，开阔乱石滩不明显。仅作地貌复核，实际下竿站位、路线和许可均未核实。</description>
+      <Point>
+        <coordinates>113.916389,23.598609,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>龙门 · 蓝田新湾附近</name>
+      <description>弯道被林坡包围，旁边有田块和道路。水面较连贯，缺少清楚的块石槽。仅作地貌复核，实际下竿站位、路线和许可均未核实。</description>
+      <Point>
+        <coordinates>114.245002,23.888055,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

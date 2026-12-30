@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>两条视频 · 三坑至江珠石溪弯</name>
+    <Placemark>
+      <name>A · 小红书片头石滩</name>
+      <description>沿溪复核参考点，推测朝向约 242°。前方约 31 米有路，遮挡未核实。未确认两处石潭和中鱼沙岸。通行与垂钓许可未核实。</description>
+      <Point>
+        <coordinates>115.187053,23.075912,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>B · 抖音开箱石滩</name>
+      <description>沿溪复核参考点，推测朝向约 228°。小桥西南约 60 米。左侧山形有偏差，朝向仅供复核。未确认两处石潭和中鱼沙岸。通行与垂钓许可未核实。</description>
+      <Point>
+        <coordinates>115.187616,23.076445,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

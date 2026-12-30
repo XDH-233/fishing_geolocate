@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>fishing_geolocate</name>
+    <description>钓鱼定位案例汇总（WGS84 参考点）。数据来自各案例《定位对比报告》，仅为桌面景观定位结果，不是实测 GPS，不代表可下竿站位；垂钓许可、可达路线和实际站位均需另行核实。</description>
+    <LookAt>
+      <longitude>114.8</longitude>
+      <latitude>24.6</latitude>
+      <altitude>0</altitude>
+      <heading>0</heading>
+      <tilt>0</tilt>
+      <range>1400000</range>
+      <altitudeMode>relativeToGround</altitudeMode>
+    </LookAt>
+    <Style id="fish-1">
+      <IconStyle>
+        <color>ff3220f0</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-2">
+      <IconStyle>
+        <color>ff00a5ff</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-3">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-4">
+      <IconStyle>
+        <color>ffffff00</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-5">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-6">
+      <IconStyle>
+        <color>ff0080ff</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-7">
+      <IconStyle>
+        <color>ff80ff00</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-8">
+      <IconStyle>
+        <color>ff00d7ff</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-9">
+      <IconStyle>
+        <color>ffff8000</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="fish-10">
+      <IconStyle>
+        <color>ffff00ff</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
+    <Placemark>
+      <name>中华少麟鳜 · 惠东白盆珠三坑溪弯（A 小红书片头）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;中华少麟鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;小红书片头与抖音开箱石滩很可能同段，首选三坑至江珠石。两片石潭和抖音中鱼沙岸未定&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.075912, 115.187053&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;小桥西南约 143 米，朝向约 242°。前方约 31 米有路，遮挡未核。沿溪两端各约 100 米为复核范围。另见附件/高潭龙门环境对照.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md"&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-1</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>115.187053,23.075912,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>中华少麟鳜 · 惠东白盆珠三坑溪弯（B 抖音开箱）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;中华少麟鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;小红书片头与抖音开箱石滩很可能同段，首选三坑至江珠石。两片石潭和抖音中鱼沙岸未定&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.076445, 115.187616&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;抖音 8 秒石滩视角，小桥西南约 62 米，朝向约 228°。左侧远山有偏差。高潭线索对应镜头未核。鱼种沿用小红书项目，抖音鱼获未鉴定。另见附件/双视频溪弯.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md"&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-1</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>115.187616,23.076445,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>大眼海鲢 · 惠东巽寮湾金海湾大道桥西南角</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;大眼海鲢&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;惠东巽寮湾金海湾大道定位_大眼海鲢&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;桥段已核验，西南角南岸平台高可信，站位估计误差约 10–20 米&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.688631, 114.756883&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./惠东巽寮湾金海湾大道定位_大眼海鲢/定位对比报告.md"&gt;惠东巽寮湾金海湾大道定位_大眼海鲢/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-2</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>114.756883,22.688631,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>红尾 · 博罗联和水库东南支汊南岸</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;红尾&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;博罗联和水库定位_红尾&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;东南支汊南岸约 100 米为高可信候选，深色近坡有偏差&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.288610, 113.926060&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./博罗联和水库定位_红尾/定位对比报告.md"&gt;博罗联和水库定位_红尾/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-3</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>113.926060,23.288610,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>波纹鳜 · 江华潇水河弯</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;波纹鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;江华潇水河弯定位_波纹鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;航拍河弯高可信；下竿站位未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;24.950000, 111.944400&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;河弯水面中心，不适合作为下岸导航终点；南岸低桥参考点为 24.94938, 111.94358。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./江华潇水河弯定位_波纹鳜/定位对比报告.md"&gt;江华潇水河弯定位_波纹鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-4</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>111.944400,24.950000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>鳜鱼 · 白盆珠水库龙窝河湾</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;鳜鱼&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;白盆珠水库龙窝河湾定位_鳜鱼&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;候选河湾；100–200 m 不确定性&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.068000, 115.103900&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;地图估点，朝南；不是现场 GPS。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./白盆珠水库龙窝河湾定位_鳜鱼/定位对比报告.md"&gt;白盆珠水库龙窝河湾定位_鳜鱼/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-5</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>115.103900,23.068000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>红老虎 · 白盆珠水库旱坑桥东南侧小湾（A，首选）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;红老虎&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;白盆珠水库_红老虎&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;两处均待核验，机位未确定，可信度偏低&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.089720, 115.120150&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;A 首选：以旱坑桥为参照，看东北端往东南约一两百米内的岸线。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./白盆珠水库_红老虎/定位对比报告.md"&gt;白盆珠水库_红老虎/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-6</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>115.120150,23.089720,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>红老虎 · 白盆珠水库松坑水东岸（B，次选）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;红老虎&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;白盆珠水库_红老虎&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;两处均待核验，机位未确定，可信度偏低&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.072910, 115.087910&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;B 次选：在 A 西南约 3.7 公里，山形拟合需要水平翻转假设。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./白盆珠水库_红老虎/定位对比报告.md"&gt;白盆珠水库_红老虎/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-6</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>115.087910,23.072910,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>鳜鱼 · 闽清浦后支汊（参考点 P）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;鳜鱼&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;闽清浦后支汊定位_鳜鱼&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;支汊高可信；落脚石、进入路线低可信&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;26.322667, 118.775999&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;约 100–110 米候选岸段，非唯一站位；岸段与路线细节见案例目录内的 候选岸段与路线线索.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./闽清浦后支汊定位_鳜鱼/定位对比报告.md"&gt;闽清浦后支汊定位_鳜鱼/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-5</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>118.775999,26.322667,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>斑鳜 · 清远罗秀洞大桥</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;清远罗秀洞大桥定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;中高候选；桥墩/架空线未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.841330, 112.876860&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./清远罗秀洞大桥定位_斑鳜/定位对比报告.md"&gt;清远罗秀洞大桥定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-7</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.876860,23.841330,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>夏威夷海鲢 · 东莞苗涌大闸头（A 主机位）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;夏威夷海鲢&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;东莞苗涌大闸头定位_夏威夷海鲢&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;高可信河湾；A/B 站位未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.760960, 113.749060&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./东莞苗涌大闸头定位_夏威夷海鲢/定位对比报告.md"&gt;东莞苗涌大闸头定位_夏威夷海鲢/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-8</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>113.749060,22.760960,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>夏威夷海鲢 · 香港梧桐河旧坝（西岸）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;夏威夷海鲢&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;香港梧桐河旧坝定位_夏威夷海鲢&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;高可信河段；坝头站位估算&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.518236, 114.114793&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./香港梧桐河旧坝定位_夏威夷海鲢/定位对比报告.md"&gt;香港梧桐河旧坝定位_夏威夷海鲢/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-8</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>114.114793,22.518236,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>鲈鱼 · 深圳大沙河</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;鲈鱼&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;深圳大沙河定位_鲈鱼&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;高可信河段；红栏方台未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.598065, 113.996518&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./深圳大沙河定位_鲈鱼/定位对比报告.md"&gt;深圳大沙河定位_鲈鱼/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-9</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>113.996518,22.598065,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>黑鲷 · 深圳人才公园北岸弯道</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;黑鲷&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;深圳人才公园定位_黑鲷&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;高可信岸段（北门东侧弯道）；下竿站位未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.518200, 113.945800&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./深圳人才公园定位_黑鲷/定位对比报告.md"&gt;深圳人才公园定位_黑鲷/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-10</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>113.945800,22.518200,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
