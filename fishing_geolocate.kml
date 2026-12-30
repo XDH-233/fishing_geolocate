@@ -103,6 +103,15 @@
       </LabelStyle>
     </Style>
     <Placemark>
+      <name>斑鳜 · 恩平锦江塘洲水闸（主闸中心）</name>
+      <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;恩平锦江塘洲水闸定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;塘洲水闸下游高可信。斑鳜展示与远楼镜头的取景范围相距约 50 米。总图标主闸中心&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;22.202880, 112.339670&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;主闸中心为影像估读。A 在闸线下游约 100 米，B 在约 60 米处。取景范围见附件/塘洲水闸与取景范围.kml，落脚点未核。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./恩平锦江塘洲水闸定位_斑鳜/定位对比报告.md"&gt;恩平锦江塘洲水闸定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+      <styleUrl>#fish-7</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.339670,22.202880,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>中华少麟鳜 · 惠东白盆珠三坑溪弯（A 小红书片头）</name>
       <description>&lt;b&gt;鱼种：&lt;/b&gt;中华少麟鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;小红书片头与抖音开箱石滩很可能同段，首选三坑至江珠石。两片石潭和抖音中鱼沙岸未定&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.075912, 115.187053&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;小桥西南约 143 米，朝向约 242°。前方约 31 米有路，遮挡未核。沿溪两端各约 100 米为复核范围。另见附件/高潭龙门环境对照.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md"&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
       <styleUrl>#fish-1</styleUrl>
