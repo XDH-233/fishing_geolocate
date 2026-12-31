@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>龙门增江 · 坑口桥以南闸坝复核</name>
+    <description>中华少鳞鳜（木叶鳜）。推测为虎跳电站，站名待核。圆圈表示估计取景范围，线条表示视线。未确认现场通行或垂钓许可。</description>
+    <LookAt>
+      <longitude>114.0545</longitude>
+      <latitude>23.53997</latitude>
+      <range>430</range>
+      <tilt>0</tilt>
+    </LookAt>
+    <Style id="sP">
+      <IconStyle>
+        <color>ff5bd4ff</color>
+        <scale>0.85</scale>
+      </IconStyle>
+      <LineStyle>
+        <color>ff5bd4ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>455bd4ff</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sA">
+      <LineStyle>
+        <color>ffdbf052</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>45dbf052</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sB">
+      <LineStyle>
+        <color>ff6289ff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>456289ff</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sC">
+      <IconStyle>
+        <color>ffffffff</color>
+        <scale>0.85</scale>
+      </IconStyle>
+      <LineStyle>
+        <color>ffffffff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>45ffffff</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sD">
+      <IconStyle>
+        <color>ffffce9e</color>
+        <scale>0.85</scale>
+      </IconStyle>
+      <LineStyle>
+        <color>ffffce9e</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>45ffce9e</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sE">
+      <IconStyle>
+        <color>ffffce9e</color>
+        <scale>0.85</scale>
+      </IconStyle>
+      <LineStyle>
+        <color>ffffce9e</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>45ffce9e</color>
+      </PolyStyle>
+    </Style>
+    <Style id="sv">
+      <LineStyle>
+        <color>ff57cbff</color>
+        <width>2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4557cbff</color>
+      </PolyStyle>
+    </Style>
+    <Folder>
+      <name>用户标点和地物</name>
+      <Placemark>
+        <name>P 原标点</name>
+        <description>用户给出的度分秒坐标，按 WGS84 解读。</description>
+        <styleUrl>#sP</styleUrl>
+        <Point>
+          <coordinates>114.0539583,23.5401472,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>C 主闸中心</name>
+        <description>总图的闸坝参考点，距 P 约 131 米。</description>
+        <styleUrl>#sC</styleUrl>
+        <Point>
+          <coordinates>114.0551502,23.5397141,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>D 蓝顶厂房</name>
+        <description>紧挨主闸，距 P 约 67 米。</description>
+        <styleUrl>#sD</styleUrl>
+        <Point>
+          <coordinates>114.0545976,23.5402944,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>E 下游楼</name>
+        <description>临水白楼的候选位置，距 B 约 114 米。</description>
+        <styleUrl>#sE</styleUrl>
+        <Point>
+          <coordinates>114.0533477,23.5396846,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>取景范围 · 半径约 12 米</name>
+      <Placemark>
+        <name>A 水泥岸边</name>
+        <description>00:06.50 和 00:16.80，距 P 约 23 米。 估计中心，未核实实际站位。</description>
+        <styleUrl>#sA</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>114.0541685,23.5401912,0 114.0541481,23.5401896,0 114.0541283,23.5401847,0 114.0541097,23.5401767,0 114.0540929,23.5401659,0 114.0540784,23.5401525,0 114.0540667,23.5401371,0 114.0540580,23.5401200,0 114.0540527,23.5401017,0 114.0540509,23.5400829,0 114.0540527,23.5400641,0 114.0540580,23.5400458,0 114.0540667,23.5400287,0 114.0540784,23.5400133,0 114.0540929,23.5399999,0 114.0541097,23.5399891,0 114.0541283,23.5399811,0 114.0541481,23.5399762,0 114.0541685,23.5399746,0 114.0541889,23.5399762,0 114.0542087,23.5399811,0 114.0542273,23.5399891,0 114.0542441,23.5399999,0 114.0542586,23.5400133,0 114.0542703,23.5400287,0 114.0542790,23.5400458,0 114.0542843,23.5400641,0 114.0542861,23.5400829,0 114.0542843,23.5401017,0 114.0542790,23.5401200,0 114.0542703,23.5401371,0 114.0542586,23.5401525,0 114.0542441,23.5401659,0 114.0542273,23.5401767,0 114.0542087,23.5401847,0 114.0541889,23.5401896,0 114.0541685,23.5401912,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>B 隔墙末端</name>
+        <description>00:49.00、01:22.70 和 01:49.50，距 P 约 53 米。 估计中心，未核实实际站位。</description>
+        <styleUrl>#sB</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>114.0544260,23.5400584,0 114.0544056,23.5400568,0 114.0543858,23.5400519,0 114.0543672,23.5400439,0 114.0543504,23.5400331,0 114.0543359,23.5400197,0 114.0543242,23.5400043,0 114.0543155,23.5399872,0 114.0543102,23.5399689,0 114.0543084,23.5399501,0 114.0543102,23.5399313,0 114.0543155,23.5399130,0 114.0543242,23.5398959,0 114.0543359,23.5398805,0 114.0543504,23.5398671,0 114.0543672,23.5398563,0 114.0543858,23.5398483,0 114.0544056,23.5398434,0 114.0544260,23.5398418,0 114.0544464,23.5398434,0 114.0544662,23.5398483,0 114.0544848,23.5398563,0 114.0545016,23.5398671,0 114.0545161,23.5398805,0 114.0545278,23.5398959,0 114.0545365,23.5399130,0 114.0545418,23.5399313,0 114.0545436,23.5399501,0 114.0545418,23.5399689,0 114.0545365,23.5399872,0 114.0545278,23.5400043,0 114.0545161,23.5400197,0 114.0545016,23.5400331,0 114.0544848,23.5400439,0 114.0544662,23.5400519,0 114.0544464,23.5400568,0 114.0544260,23.5400584,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>估计视线 · 真北顺时针</name>
+      <visibility>0</visibility>
+      <Placemark>
+        <name>A · 00:06.50 · 139°</name>
+        <description>画面中心朝向，长度仅供示意。</description>
+        <styleUrl>#sv</styleUrl>
+        <LineString>
+          <coordinates>114.0541685,23.5400829,0 114.0550042,23.5391971,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>A · 00:16.80 · 100°</name>
+        <description>画面中心朝向，长度仅供示意。</description>
+        <styleUrl>#sv</styleUrl>
+        <LineString>
+          <coordinates>114.0541685,23.5400829,0 114.0551335,23.5399261,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>B · 00:49.00 · 236°</name>
+        <description>画面中心朝向，长度仅供示意。</description>
+        <styleUrl>#sv</styleUrl>
+        <LineString>
+          <coordinates>114.0544260,23.5399501,0 114.0530856,23.5391171,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>B · 01:19.00 · 193°</name>
+        <description>画面中心朝向，长度仅供示意。</description>
+        <styleUrl>#sv</styleUrl>
+        <LineString>
+          <coordinates>114.0544260,23.5399501,0 114.0540623,23.5384986,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>B · 01:22.70 · 129°</name>
+        <description>画面中心朝向，长度仅供示意。</description>
+        <styleUrl>#sv</styleUrl>
+        <LineString>
+          <coordinates>114.0544260,23.5399501,0 114.0552636,23.5393251,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

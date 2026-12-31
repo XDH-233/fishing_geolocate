@@ -102,6 +102,15 @@
         <scale>0.9</scale>
       </LabelStyle>
     </Style>
+    <Style id="fish-11">
+      <IconStyle>
+        <color>ff3220f0</color>
+        <scale>1.1</scale>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.9</scale>
+      </LabelStyle>
+    </Style>
     <Folder>
       <name>江门市</name>
       <open>1</open>
@@ -118,6 +127,15 @@
     <Folder>
       <name>惠州市</name>
       <open>1</open>
+      <Placemark>
+        <name>中华少鳞鳜 · 龙门增江坑口桥南闸坝（主闸中心）</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;中华少鳞鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;龙门增江坑口桥南闸坝定位_中华少鳞鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;坑口桥以南闸坝及下游右岸高可信。推测为虎跳电站，两个取景范围相距约 30 米。总图标主闸中心&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.539714, 114.055150&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;主闸为影像估读。用户标点在蓝顶厂房西侧，距前段岸边约 23 米，距后段隔墙末端约 53 米。另见附件/增江闸坝复核.kml。站名及落脚点未核。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./龙门增江坑口桥南闸坝定位_中华少鳞鳜/定位对比报告.md"&gt;龙门增江坑口桥南闸坝定位_中华少鳞鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-11</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>114.055150,23.539714,0</coordinates>
+        </Point>
+      </Placemark>
       <Placemark>
         <name>中华少麟鳜 · 惠东白盆珠三坑溪弯（A 小红书片头）</name>
         <description>&lt;b&gt;鱼种：&lt;/b&gt;中华少麟鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;小红书片头与抖音开箱石滩很可能同段，首选三坑至江珠石。两片石潭和抖音中鱼沙岸未定&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.075912, 115.187053&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;小桥西南约 143 米，朝向约 242°。前方约 31 米有路，遮挡未核。沿溪两端各约 100 米为复核范围。另见附件/高潭龙门环境对照.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md"&gt;惠东白盆珠三坑溪弯定位_中华少麟鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
