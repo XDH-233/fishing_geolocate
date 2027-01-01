@@ -238,6 +238,24 @@
           <coordinates>112.876860,23.841330,0</coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>斑鳜 · 清远滨江杉岗大桥（A 风机段）</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;清远滨江杉岗与头巾滩双桥定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;风机段首选杉岗大桥靠西南岸，起鱼段首选头巾滩大桥北侧过水段。两处相距约 1.25 公里，具体船位未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.790750, 112.916510&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;2.87 至 17.83 秒。桥段高可信，西南岸一侧沿桥约 50 米为复核范围。向西北约 307° 可对照山脊风机。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./清远滨江杉岗与头巾滩双桥定位_斑鳜/定位对比报告.md"&gt;清远滨江杉岗与头巾滩双桥定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-7</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>112.916510,23.790750,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>斑鳜 · 清远滨江头巾滩大桥（B 起鱼段）</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;清远滨江杉岗与头巾滩双桥定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;风机段首选杉岗大桥靠西南岸，起鱼段首选头巾滩大桥北侧过水段。两处相距约 1.25 公里，具体船位未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.779450, 112.916230&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;片头及 17.83 秒以后。北侧过水段约 80 米为较可信候选，32 秒左侧山线仍有偏差。桥下船钓许可未核。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./清远滨江杉岗与头巾滩双桥定位_斑鳜/定位对比报告.md"&gt;清远滨江杉岗与头巾滩双桥定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-7</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>112.916230,23.779450,0</coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>东莞市</name>

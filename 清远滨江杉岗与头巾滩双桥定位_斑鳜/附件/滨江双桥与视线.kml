@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>斑鳜 · 滨江两处候选水域与视线</name>
+    <Placemark>
+      <name>A · 杉岗大桥风机段</name>
+      <description>2.87–17.83 秒，高可信桥段。西南岸一侧约 50 米水域，船位未实测。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfe852</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcfe852</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9165100,23.7907500,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>B · 头巾滩大桥北侧过水段</name>
+      <description>片头及起鱼段首选。北侧过水段约 80 米，未核定具体桥墩或船位。</description>
+      <Style>
+        <IconStyle>
+          <color>ff55cdff</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ff55cdff</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9162300,23.7794500,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>C · 南侧过水段（反例）</name>
+      <description>仅为比较候选，未纳入总图。</description>
+      <Style>
+        <IconStyle>
+          <color>ffbbbbbb</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffbbbbbb</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9168300,23.7776300,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>风机 · 基座估读</name>
+      <description>从 A 约 307°，距离约 1.72 公里。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcc77ff</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcc77ff</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9030000,23.8000100,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>A 至风机视线</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfe852</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcfe852</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9165100,23.7907500,0 112.9030000,23.8000100,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>A 近坡视线</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfe852</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcfe852</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9165100,23.7907500,0 112.9152330,23.7899881,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>A 桥下东南视线</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfe852</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcfe852</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9165100,23.7907500,0 112.9228951,23.7805891,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>B 远峰视线</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ff55cdff</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ff55cdff</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9162300,23.7794500,0 112.9045499,23.7697875,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>A 沿桥复核范围</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfe852</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ffcfe852</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9164382,23.7905342,0 112.9165818,23.7909658,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>B 沿桥复核范围</name>
+      <description>用于核对方向。线段仅表示视线或复核范围。</description>
+      <Style>
+        <IconStyle>
+          <color>ff55cdff</color>
+        </IconStyle>
+        <LineStyle>
+          <color>ff55cdff</color>
+          <width>3</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.9160892,23.7797870,0 112.9163708,23.7791130,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
