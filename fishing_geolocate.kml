@@ -230,6 +230,24 @@
       <name>清远市</name>
       <open>1</open>
       <Placemark>
+        <name>斑鳜 · 清远滨江杉岗大桥西北河弯（估计船位）</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;清远滨江杉岗大桥西北河弯定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;杉岗大桥为高可信候选，推测船在桥西北约 560 米，沿西侧林岸约 110 米水面。具体船位及咬口未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.795280, 112.913910&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;93.50 秒向东南约 151° 看杉岗大桥。标点是船位范围中部，桥段与视线见附件/杉岗河弯与视线.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./清远滨江杉岗大桥西北河弯定位_斑鳜/定位对比报告.md"&gt;清远滨江杉岗大桥西北河弯定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-7</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>112.913910,23.795280,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>斑鳜 · 连州星子河杨屋斜坝（东北端）</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;连州星子河杨屋斜坝定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;杨屋村北侧斜坝为高可信候选，首选大陂洞一侧东北端约 27 米。具体站位及鱼获地点未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;24.968540, 112.524010&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;约 2 秒朝西偏南，约 3 秒左转后看向西南偏西。标点为地形和卫星图估读，见附件/杨屋斜坝与视线.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./连州星子河杨屋斜坝定位_斑鳜/定位对比报告.md"&gt;连州星子河杨屋斜坝定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-7</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>112.524010,24.968540,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>斑鳜 · 连州东陂河楼陂河弯</name>
         <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;连州东陂河楼陂河弯定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;楼陂村北侧河弯为高可信候选，沿河上下游各约 80 米。具体船位和咬口未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;24.841500, 112.315530&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;斜堰上游的水面参考点。双峰方向约 89°、109°，右转山肩约 161°。见附件/楼陂河弯与视线.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./连州东陂河楼陂河弯定位_斑鳜/定位对比报告.md"&gt;连州东陂河楼陂河弯定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
         <styleUrl>#fish-7</styleUrl>

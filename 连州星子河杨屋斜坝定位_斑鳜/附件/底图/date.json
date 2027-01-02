@@ -1,0 +1,26 @@
+{
+ "results": [
+  {
+   "layerId": 0,
+   "layerName": "World Imagery",
+   "displayFieldName": "SOURCE_INFO",
+   "value": "Vivid",
+   "attributes": {
+    "OBJECTID": "5238659",
+    "Shape": "Polygon",
+    "DATE (YYYYMMDD)": "20230416",
+    "RESOLUTION (M)": "0.5",
+    "ACCURACY (M)": "5",
+    "DESCRIPTION": "WV02",
+    "SOURCE_INFO": "Vivid",
+    "SOURCE": "Vantor",
+    "SRC_DATE2": "4/16/2023",
+    "MinMapLevel": "12",
+    "MaxMapLevel": "18",
+    "DrawOrder": "80",
+    "BlockName": "Vivid_Standard_CN35_25Q4",
+    "ReleaseName": "Raster Basemaps 2026.R05"
+   }
+  }
+ ]
+}

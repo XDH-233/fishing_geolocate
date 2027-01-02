@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>星子河杨屋村斜坝 · 影像复核</name>
+    <description>WGS84。线条表示影像范围和观察方向，实际站位及通行条件未核。</description>
+    <Placemark>
+      <name>A 斜坝东北端 · 拍摄范围参考</name>
+      <description>斑鳜。面向西偏南，大陂洞一侧。地形与卫星图推断。</description>
+      <Style>
+        <IconStyle>
+          <color>ff00d5ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5240100,24.9685400,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>B 西南端 · 对照</name>
+      <description>靠杨屋一侧，可能为 3 秒画面左侧的混凝土结构。</description>
+      <Style>
+        <IconStyle>
+          <color>ffcfbd94</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5235069,24.9680757,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>东北端约 27 米复核段</name>
+      <description>依据影像估读。</description>
+      <Style>
+        <LineStyle>
+          <color>ff00d5ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5241131,24.9686544,0 112.5240100,24.9685400,0 112.5239414,24.9684647,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>对端视线</name>
+      <description>约 224.6°，自真北顺时针量取。</description>
+      <Style>
+        <LineStyle>
+          <color>ffcbeb53</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5240100,24.9685400,0 112.5235069,24.9680757,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>2 秒画面中心</name>
+      <description>约 259.0°，自真北顺时针量取。</description>
+      <Style>
+        <LineStyle>
+          <color>ffcbeb53</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5240100,24.9685400,0 112.5223564,24.9682472,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>3 秒画面中心</name>
+      <description>约 242.5°，自真北顺时针量取。</description>
+      <Style>
+        <LineStyle>
+          <color>ffcbeb53</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>112.5240100,24.9685400,0 112.5227355,24.9679356,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
