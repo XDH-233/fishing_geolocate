@@ -230,6 +230,15 @@
       <name>清远市</name>
       <open>1</open>
       <Placemark>
+        <name>斑鳜 · 连州东陂河楼陂河弯</name>
+        <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;连州东陂河楼陂河弯定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;楼陂村北侧河弯为高可信候选，沿河上下游各约 80 米。具体船位和咬口未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;24.841500, 112.315530&lt;br/&gt;&lt;b&gt;备注：&lt;/b&gt;斜堰上游的水面参考点。双峰方向约 89°、109°，右转山肩约 161°。见附件/楼陂河弯与视线.kml。&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./连州东陂河楼陂河弯定位_斑鳜/定位对比报告.md"&gt;连州东陂河楼陂河弯定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
+        <styleUrl>#fish-7</styleUrl>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>112.315530,24.841500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>斑鳜 · 清远罗秀洞大桥</name>
         <description>&lt;b&gt;鱼种：&lt;/b&gt;斑鳜&lt;br/&gt;&lt;b&gt;案例：&lt;/b&gt;清远罗秀洞大桥定位_斑鳜&lt;br/&gt;&lt;b&gt;结论边界：&lt;/b&gt;中高候选；桥墩/架空线未核&lt;br/&gt;&lt;b&gt;坐标（WGS84）：&lt;/b&gt;23.841330, 112.876860&lt;br/&gt;&lt;b&gt;报告：&lt;/b&gt;&lt;a href="./清远罗秀洞大桥定位_斑鳜/定位对比报告.md"&gt;清远罗秀洞大桥定位_斑鳜/定位对比报告.md&lt;/a&gt;&lt;br/&gt;&lt;i&gt;仅为景观定位参考，非实测 GPS；垂钓许可、可达路线和实际站位需另行核实。&lt;/i&gt;</description>
         <styleUrl>#fish-7</styleUrl>
