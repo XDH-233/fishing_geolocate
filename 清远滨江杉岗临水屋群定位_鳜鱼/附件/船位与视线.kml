@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>滨江河杉岗大桥西北河弯 · 鳜鱼</name>
+<Placemark><name>A 屋群镜头估计船位</name><description>WGS84，沿西侧林岸约70米水面复核，视线仅用于地物辨认。</description><Point><coordinates>112.913822,23.795751,0</coordinates></Point></Placemark>
+<Placemark><name>沿岸复核范围</name><Style><LineStyle><color>ffffffff</color><width>7</width></LineStyle></Style><LineString><coordinates>112.913768,23.796065 112.913822,23.795751 112.913908,23.795437</coordinates></LineString></Placemark>
+<Placemark><name>94秒镜头中心约36°</name><Style><LineStyle><color>ffe0f66d</color><width>3</width></LineStyle></Style><LineString><coordinates>112.913822,23.795751 112.915176,23.797493</coordinates></LineString></Placemark>
+<Placemark><name>屋群方向约58°</name><Style><LineStyle><color>ff52cbff</color><width>3</width></LineStyle></Style><LineString><coordinates>112.913822,23.795751 112.915608,23.796772</coordinates></LineString></Placemark>
+<Placemark><name>杉岗大桥过水段参考</name><Point><coordinates>112.916579,23.790872,0</coordinates></Point></Placemark>
+</Document></kml>
